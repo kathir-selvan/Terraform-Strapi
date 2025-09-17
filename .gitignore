@@ -1,0 +1,11 @@
+# Terraform auto-generated
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# AWS keys
+*.pem
+
+# Node / Docker
+node_modules/
